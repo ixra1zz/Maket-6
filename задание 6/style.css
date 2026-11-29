@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #000;
+    background-color: #fff;
+    padding: 15px;
+}
+
+.wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    border: 1px solid #000;
+}
+
+/* Шапка */
+.header {
+    border-bottom: 1px solid #000;
+    padding: 25px 0;
+}
+
+.header-content {
+    width: 56%;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.menu {
+    border: 1px solid #000;
+    padding: 10px 12px;
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #0000ee;
+}
+
+.menu a.active {
+    color: #ff0000;
+    text-decoration: underline;
+}
+
+.main-container {
+    display: flex;
+    border-bottom: 1px solid #000;
+}
+
+.sidebar {
+    width: 22%;
+    padding: 25px 20px;
+}
+
+.sidebar.left {
+    border-right: 1px solid #000;
+}
+
+.sidebar.right {
+    border-left: 1px solid #000;
+}
+
+.content {
+    width: 56%;
+    padding: 30px 25px;
+}
+
+.content h1 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.content p {
+    margin-bottom: 14px;
+    line-height: 1.35;
+    text-align: justify;
+}
+
+.content p:last-child {
+    margin-bottom: 0;
+}
+
+.footer {
+    text-align: center;
+    padding: 35px 0;
+}
+
+
+
+
